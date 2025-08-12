@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+*.o
+*.d
+straights
+
+# Documentation (ignore whole folder)
+documentation/
+docs/
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
